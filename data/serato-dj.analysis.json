@@ -119,24 +119,27 @@
    },
    "actions": {
     "n": 16,
-    "specific": 14,
-    "noise": 2,
+    "specific": 15,
+    "noise": 1,
     "requests": [
      {
-      "request": "Lower subscription price point",
-      "count": 5,
+      "request": "Lower the subscription and app price",
+      "count": 8,
       "ids": [
+       "14765491232",
+       "14703591116",
        "14698967783",
+       "14694352547",
        "14693579818",
        "14692727965",
        "14689778149",
        "14687227753"
       ],
-      "quote": "Justify $150 for a phone application?",
-      "stars": 2
+      "quote": "… The price is way out there but I see why they did it. It is like having Serato but in a different build. The Computer version is far superior to the app for now. The app …",
+      "stars": 3
      },
      {
-      "request": "Allow existing desktop owners to use app without subscription",
+      "request": "Allow existing desktop owners to use app features",
       "count": 4,
       "ids": [
        "14779719750",
@@ -144,31 +147,31 @@
        "14689917145",
        "14686849302"
       ],
-      "quote": "… This really could have been cool but in no world am I paying a subscription fee for something you already made me purchase once before. Rekordbox all day long after this …",
+      "quote": "The app seems pretty feature filled, and works well. I was really happy to see that it had stems. Charging again when I already own the desktop version is pretty wild, …",
+      "stars": 3
+     },
+     {
+      "request": "Offer free trials before charging users",
+      "count": 1,
+      "ids": [
+       "14807992155"
+      ],
+      "quote": "… I used to own the suits for my 1000sr in years for similar reason I haven’t used Serato in years and upon downloading the app got charged immediately with no trial super …",
       "stars": 1
      },
      {
-      "request": "Add Flip mode and multiple streaming services",
+      "request": "Add Flip mode to the app",
       "count": 1,
       "ids": [
        "14765491232"
       ],
       "quote": "… The app has no flip , no way to get multiple streaming services to use. The app is also heavy IoS uses. So my phone has to be on 10 mms to perform without sound having …",
       "stars": 3
-     },
-     {
-      "request": "Add Native music Sync and video capabilities",
-      "count": 1,
-      "ids": [
-       "14703591116"
-      ],
-      "quote": "The App costs 275% more than DJAY and offers 2750% less features, there’s no Native music Sync, only cloud sign in, no video capabilities, still using the old crate …",
-      "stars": 1
      }
     ],
-    "direction": "Prioritize investigating a lower subscription price point and a way for existing desktop owners to access the app without a subscription to address the primary cost-related complaints. We should also track the requests for Flip mode, multiple streaming services, and Native music Sync/video capabilities as secondary roadmap considerations.",
-    "outcome": "Users will feel the app is more accessible and provides better value relative to their existing hardware investments.",
-    "check": "The success will be measured by a decrease in the share of reviews citing cost and paywalls in subsequent releases."
+    "direction": "Prioritize lowering the subscription and app price to address the primary driver of dissatisfaction, then investigate a pathway for existing desktop owners to access app features.",
+    "outcome": "Users will feel the product offers better value and more continuity between desktop and mobile platforms.",
+    "check": "The share of reviews mentioning price and desktop feature access should decrease in subsequent releases."
    }
   },
   {
@@ -257,21 +260,31 @@
    },
    "actions": {
     "n": 17,
-    "specific": 12,
-    "noise": 5,
+    "specific": 13,
+    "noise": 4,
     "requests": [
      {
-      "request": "Enable access to local Apple Music library",
+      "request": "Improve library management",
+      "count": 2,
+      "ids": [
+       "14741709022",
+       "14711544190"
+      ],
+      "quote": "… Needs library improvements. Unable to utilize your Apple Music library you own is needed. It thinks everything is streamed even though it’s your own and in MP3 format. A …",
+      "stars": 3
+     },
+     {
+      "request": "Enable access to local Apple Music/MP3 library",
       "count": 2,
       "ids": [
        "14711544190",
        "14694045342"
       ],
-      "quote": "… The main thing though was that I couldn’t even access my local music! That’s crazy! It was so easy to import in djay.",
-      "stars": 2
+      "quote": "… Unable to utilize your Apple Music library you own is needed. It thinks everything is streamed even though it’s your own and in MP3 format. A for effort though.",
+      "stars": 3
      },
      {
-      "request": "Offer a free trial before charging",
+      "request": "Offer free trial before charging users",
       "count": 1,
       "ids": [
        "14807992155"
@@ -280,27 +293,18 @@
       "stars": 1
      },
      {
-      "request": "Allow DVS use without a subscription",
+      "request": "Avoid subscription fees for previously purchased DVS",
       "count": 1,
       "ids": [
        "14779719750"
       ],
-      "quote": "… This really could have been cool but in no world am I paying a subscription fee for something you already made me purchase once before. Rekordbox all day long after this …",
-      "stars": 1
-     },
-     {
-      "request": "Add Flip and multiple streaming services",
-      "count": 1,
-      "ids": [
-       "14765491232"
-      ],
-      "quote": "… The app has no flip , no way to get multiple streaming services to use. The app is also heavy IoS uses. So my phone has to be on 10 mms to perform without sound having …",
-      "stars": 3
+      "quote": "",
+      "stars": null
      }
     ],
-    "direction": "Prioritize implementing local Apple Music library access and investigating the addition of Flip and more streaming services to address the most frequent feature gap requests.",
-    "outcome": "Users will have more integrated ways to access their existing music collections and streaming options within the app.",
-    "check": "The share of reviews requesting local library access and additional streaming services should decrease relative to the total number of reviews."
+    "direction": "Prioritize improving library management and enabling access to local Apple Music/MP3 libraries to address the most frequent specific feature gaps.",
+    "outcome": "Users will find the software more competitive and integrated with their existing music collections.",
+    "check": "The share of reviews requesting library management and local library access should decrease relative to the total number of reviews."
    }
   },
   {
@@ -391,7 +395,7 @@
       "stars": 2
      },
      {
-      "request": "Fix Master Output playing only through iPhone speakers",
+      "request": "Fix Master Output playing only through phone speakers",
       "count": 1,
       "ids": [
        "14806994060"
@@ -400,27 +404,27 @@
       "stars": 1
      },
      {
-      "request": "Allow editing and removing library categories like genre/key",
+      "request": "Fix audio dropouts during playback",
       "count": 1,
       "ids": [
-       "14741709022"
+       "14806994060"
       ],
-      "quote": "They still needs dj library to be able to add or remove song titles and be able to remove unwanted categories charts such like genre, or key ect if they made that change …",
-      "stars": 5
+      "quote": "No matter what I try, the Master Output only plays thru my phone speakers on my iPhone 17. And sound STILL drops out every few minutes. Good luck trying to navigate your …",
+      "stars": 1
      },
      {
-      "request": "Add native music sync and video capabilities",
+      "request": "Add sorting options for BPM, Title, Date, and Key",
       "count": 1,
       "ids": [
-       "14703591116"
+       "14806994060"
       ],
-      "quote": "The App costs 275% more than DJAY and offers 2750% less features, there’s no Native music Sync, only cloud sign in, no video capabilities, still using the old crate …",
+      "quote": "… Want to Sort By .., BPM? Title? Date added? Key? Fumbling on your screen isn’t a good look at gigs. Got a controller that comes with full Serato Pro enabled? Not on your …",
       "stars": 1
      }
     ],
-    "direction": "Prioritize implementing access to iTunes and Apple Music libraries to address the largest segment of specific user requests.",
-    "outcome": "Users will be able to seamlessly integrate their existing Apple music collections into the Serato DJ interface.",
-    "check": "The share of reviews regarding music library access should decrease relative to the total number of reviews."
+    "direction": "Prioritize implementing access to iTunes and Apple Music libraries, as this is the most frequent request, followed by addressing the master output and audio dropout bugs.",
+    "outcome": "Users will be able to seamlessly integrate their existing Apple music collections and experience stable, correctly routed audio playback.",
+    "check": "The success will be measured by a decrease in the share of reviews reporting library access issues and audio playback bugs across subsequent releases."
    }
   },
   {
@@ -501,7 +505,7 @@
       "stars": 2
      },
      {
-      "request": "Add support for Korg Kaoss DJ",
+      "request": "Add Korg Kaoss DJ support",
       "count": 1,
       "ids": [
        "14742583828"
@@ -510,22 +514,22 @@
       "stars": 2
      },
      {
-      "request": "Add support for Rane Four",
+      "request": "Add custom MIDI mapping support",
+      "count": 1,
+      "ids": [
+       "14742583828"
+      ],
+      "quote": "… Funnily they call it obsolete on their website, yet they support Vestax that went out of business ages ago. Also no way to do your own mappings like competition.",
+      "stars": 2
+     },
+     {
+      "request": "Add Rane Four support",
       "count": 1,
       "ids": [
        "14715423380"
       ],
       "quote": "… I will change my review once I can use my rane four.",
       "stars": 1
-     },
-     {
-      "request": "Fix FLX10 jog wheel display and audio driver error",
-      "count": 1,
-      "ids": [
-       "14695631530"
-      ],
-      "quote": "… I am very disappointed to see that the jog wheel displays on my FLX10 are not working with this app. It’s so close to being great. They say “no audio driver” despite …",
-      "stars": 3
      }
     ],
     "single": true,
@@ -597,11 +601,38 @@
       ],
       "quote": "… Audio was playing through the speakers perfectly fine a few days ago, but now it only plays through my phone. I’ve tried to reset, and just about everything else. This …",
       "stars": 2
+     },
+     {
+      "request": "Fix audio dropping out every few minutes",
+      "count": 1,
+      "ids": [
+       "14806994060"
+      ],
+      "quote": "… And sound STILL drops out every few minutes. Good luck trying to navigate your own playlists or library. Want to Sort By .., BPM? Title? Date added? Key? Fumbling on …",
+      "stars": 1
+     },
+     {
+      "request": "Improve playlist sorting and library navigation",
+      "count": 1,
+      "ids": [
+       "14806994060"
+      ],
+      "quote": "… Good luck trying to navigate your own playlists or library. Want to Sort By .., BPM? Title? Date added? Key? Fumbling on your screen isn’t a good look at gigs. Got a …",
+      "stars": 1
+     },
+     {
+      "request": "Offer a lower tier Serato DJ Pro price point",
+      "count": 1,
+      "ids": [
+       "14806994060"
+      ],
+      "quote": "… Getting the lower tier Serato DJ pro on its own would still cost you $199 for partial feature unlock Serato, I’ve been a loyal supporter since 2005, when Scratch Live …",
+      "stars": 1
      }
     ],
-    "direction": "Investigate and resolve the bug causing the Master Output to play exclusively through phone speakers, as reported in 2 reviews.",
-    "outcome": "Users should be able to route Master Output to external hardware instead of being restricted to phone speakers.",
-    "check": "The share of reviews reporting Master Output audio bugs should decrease from 2 in the current release."
+    "direction": "Prioritize fixing the master output playing only through phone speakers and the audio dropping out every few minutes to address the most frequent and critical stability issues. We should also investigate playlist sorting and library navigation improvements once audio stability is resolved.",
+    "outcome": "Users will experience consistent audio routing to external hardware and uninterrupted playback during DJ sets.",
+    "check": "The share of reviews mentioning master output bugs and audio dropouts should decrease in subsequent releases."
    }
   },
   {

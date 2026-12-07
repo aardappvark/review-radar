@@ -138,64 +138,73 @@
    },
    "actions": {
     "n": 25,
-    "specific": 20,
-    "noise": 5,
+    "specific": 21,
+    "noise": 4,
     "requests": [
      {
-      "request": "Remove unskippable video ads upon opening the app",
-      "count": 8,
-      "ids": [
-       "14808836088",
-       "14554342924",
-       "14549223527",
-       "14548885185",
-       "14548274059",
-       "14548012829",
-       "14544337880",
-       "14543643322"
-      ],
-      "quote": "Added unskippable video ads to the landing page that directly inhibits using the product as designed.",
-      "stars": 1
-     },
-     {
-      "request": "Stop full screen pop up ads from covering display",
-      "count": 5,
+      "request": "Remove full-screen and pop-up ads on app launch",
+      "count": 12,
       "ids": [
        "14744513993",
        "14723986399",
-       "14692903706",
        "14648552994",
-       "14545781602"
+       "14554342924",
+       "14549223527",
+       "14549154704",
+       "14548885185",
+       "14548274059",
+       "14548012829",
+       "14545781602",
+       "14544337880",
+       "14543643322"
       ],
-      "quote": "I couldn't stand the sheer amount of ads: full screen pop ups, floating video players, embedded ads that float on scroll - and all of them with jarring visual movement …",
+      "quote": "Opened my app to a full screen fifteen second pop up ad five minutes ago. You cannot be serious. ‘Skip ad’ bar like this is youtube. Are you serious? For a product that …",
       "stars": 1
      },
      {
-      "request": "Stop ads from obstructing screen or blocking lists",
-      "count": 5,
+      "request": "Stop ads from obstructing screen or lists",
+      "count": 8,
       "ids": [
        "14778078841",
        "14757899992",
+       "14692903706",
        "14680668060",
+       "14648552994",
        "14553512701",
+       "14544337880",
        "14503070447"
       ],
       "quote": "I understand having ads but why do you have one that’s literally in the way and cannot be cancelled out of the screen? It literally blocks my list.",
       "stars": 1
      },
      {
-      "request": "Remove ads that trigger when posting reviews",
-      "count": 1,
+      "request": "Stop unskippable video ads on landing page",
+      "count": 5,
       "ids": [
-       "14764579517"
+       "14808836088",
+       "14764579517",
+       "14549223527",
+       "14548274059",
+       "14544337880"
       ],
-      "quote": "… If you don’t pay them they will force you to watch a commercial when you press POST on your movie review.",
+      "quote": "Added unskippable video ads to the landing page that directly inhibits using the product as designed.",
+      "stars": 1
+     },
+     {
+      "request": "Remove floating and scrolling ads",
+      "count": 3,
+      "ids": [
+       "14778078841",
+       "14692903706",
+       "14553512701"
+      ],
+      "quote": "I couldn't stand the sheer amount of ads: full screen pop ups, floating video players, embedded ads that float on scroll - and all of them with jarring visual movement …",
       "stars": 1
      }
     ],
-    "direction": "Prioritize reducing ad intrusiveness by addressing unskippable video ads upon app launch and full-screen pop-ups, as these represent the largest share of specific complaints.",
-    "outcome": "Users will experience fewer interruptions to their app navigation and content viewing.",
-    "check": "The share of reviews mentioning unskippable video ads and full-screen pop-ups should decrease in subsequent releases."
+    "direction": "Prioritize removing full-screen and pop-up ads on app launch to address the largest segment of user complaints regarding ad intrusiveness.",
+    "outcome": "Users will experience a less interrupted entry into the app without immediate interstitial interruptions.",
+    "check": "The share of reviews mentioning full-screen and pop-up ads on launch should decrease in subsequent releases."
    }
   },
   {
@@ -312,7 +321,7 @@
       "stars": 2
      },
      {
-      "request": "Reduce frequency or size of ads",
+      "request": "Reduce frequency and intrusiveness of ads",
       "count": 2,
       "ids": [
        "14549223527",
@@ -331,9 +340,9 @@
       "stars": 1
      }
     ],
-    "direction": "Prioritize implementing native support and scaling for iPhone Duo and addressing the issue of the app taking control of phone audio. These two requests represent the largest share of actionable feedback.",
-    "outcome": "Users will have a more seamless experience on foldable devices and more control over their device's audio playback.",
-    "check": "The share of reviews mentioning iPhone Duo scaling and audio control should decrease in subsequent releases."
+    "direction": "Prioritize implementing native support and scaling for iPhone Duo and addressing the issue of the app taking control of phone audio to resolve the most frequent specific UX complaints.",
+    "outcome": "Users will experience a more seamless interface on foldable devices and less disruption to their device's audio management.",
+    "check": "The share of reviews mentioning iPhone Duo scaling and audio control issues should decrease in subsequent releases."
    }
   },
   {
@@ -405,8 +414,8 @@
    },
    "actions": {
     "n": 7,
-    "specific": 5,
-    "noise": 2,
+    "specific": 6,
+    "noise": 1,
     "requests": [
      {
       "request": "Fix video store streaming interruptions and buffering",
@@ -419,7 +428,7 @@
       "stars": 1
      },
      {
-      "request": "Prevent phone overheating when using the app",
+      "request": "Prevent app from overheating phone",
       "count": 1,
       "ids": [
        "14691858347"
@@ -428,27 +437,27 @@
       "stars": 2
      },
      {
-      "request": "Fix black screen on startup for iOS 27",
+      "request": "Fix video store disconnecting and logging users out",
       "count": 1,
       "ids": [
-       "14575047170"
+       "14601634055"
       ],
-      "quote": "Might be an issue with a new update, but the app just shows a black screen when opening now on iOS 27",
-      "stars": 1
+      "quote": "The new video store function is really cool but not when it disconnects 3/4ths into a film, logs you out, and then won’t resume from your last place after you’re forced …",
+      "stars": 3
      },
      {
-      "request": "Prevent app from erasing logged movie reviews",
+      "request": "Fix video store failing to resume playback",
       "count": 1,
       "ids": [
-       "14496318409"
+       "14601634055"
       ],
-      "quote": "Once in a while this app will wipe ALL of my logged movies. Spent years logging them just for all of them to disappear. Very sad, happened to me twice!",
-      "stars": 2
+      "quote": "The new video store function is really cool but not when it disconnects 3/4ths into a film, logs you out, and then won’t resume from your last place after you’re forced …",
+      "stars": 3
      }
     ],
-    "direction": "Start with the most-asked change: fix video store streaming interruptions and buffering (2 of 7 reviews).",
-    "outcome": "Fewer reviews raising this problem after the release that ships it.",
-    "check": "Watch this complaint's share of reviews in the next release on the \"Did the fix work?\" chart."
+    "direction": "Prioritize resolving video store streaming interruptions, buffering, and playback resumption issues to stabilize the core viewing experience. We should also investigate the cause of user logouts and device overheating.",
+    "outcome": "Users will experience uninterrupted video playback and stable app performance without being logged out or overheating their devices.",
+    "check": "The share of reviews mentioning video store stability and device overheating should decrease in subsequent releases."
    }
   },
   {
@@ -528,7 +537,7 @@
       "stars": 1
      },
      {
-      "request": "Prevent random sign-outs and session timeouts",
+      "request": "Prevent random sign-outs and log entries limit",
       "count": 2,
       "ids": [
        "14743007886",
@@ -536,11 +545,20 @@
       ],
       "quote": "Put a lot of thought into making lists, reviews and recalling things I have watched only for my letterboxd to randomly sign out. I don't remember my password or username …",
       "stars": 1
+     },
+     {
+      "request": "Fix password reset and verification errors",
+      "count": 1,
+      "ids": [
+       "14508083791"
+      ],
+      "quote": "… Also I tried resetting the password and it still says “there’s a human error.” Like bruh it’s not my fault this app sucks. I’m glad I never spent my hard earned cash on …",
+      "stars": 1
      }
     ],
-    "direction": "Prioritize fixing account creation and login failures, followed by addressing random sign-outs and session timeouts, to stabilize core user access.",
-    "outcome": "Users should be able to create accounts and remain logged in without unexpected session interruptions.",
-    "check": "The share of reviews mentioning login failures and random sign-outs should decrease relative to the total number of reviews."
+    "direction": "Prioritize fixing account creation and login failures, as well as random sign-outs and log entry limits, to address the most frequent stability issues. Address password reset and verification errors once the primary authentication flow is stabilized.",
+    "outcome": "Users should be able to create accounts, stay logged in, and manage their credentials without technical errors.",
+    "check": "The share of reviews mentioning login failures, sign-outs, and verification errors should decrease in subsequent releases."
    }
   },
   {
@@ -633,7 +651,7 @@
     "noise": 2,
     "requests": [
      {
-      "request": "Add TV shows and series to the app",
+      "request": "Add TV shows and series support",
       "count": 3,
       "ids": [
        "14776232185",
@@ -644,14 +662,15 @@
       "stars": 5
      },
      {
-      "request": "Add movie age ratings and content warnings",
-      "count": 2,
+      "request": "Add movie ratings like PG or R",
+      "count": 3,
       "ids": [
+       "14776232185",
        "14551030772",
        "14521655113"
       ],
-      "quote": "i love this app and i think it’s so amazing, but i would like to see the actual rating of the movie. like R, or TV-14, or PG-13. yk? bc as someone who doesn’t like to …",
-      "stars": 5
+      "quote": "Idk, I can’t find the rating system for the movies I want to watch. Like I want to if it’s PG or rated R or not. I need to know! Also I wish they’re were shows on here, …",
+      "stars": 4
      },
      {
       "request": "Add iPhone Duo support",
@@ -664,18 +683,19 @@
       "stars": 4
      },
      {
-      "request": "Add 'Where to watch' toggle to mobile app",
-      "count": 1,
+      "request": "Add a randomizer for the watchlist",
+      "count": 2,
       "ids": [
-       "14783012966"
+       "14724693890",
+       "14666375247"
       ],
-      "quote": "Where to watch toggle is not available for the mobile app. This is so disappointing that this feature is not available even for the paid users. They only have this …",
-      "stars": 2
+      "quote": "As someone with over 400 movies on my watchlist, I would love a feature that would help ease my indecision - something as simple as a randomizer would allow me to …",
+      "stars": 4
      }
     ],
-    "direction": "Prioritize adding TV shows and series to the app to address the most frequent specific feature request.",
-    "outcome": "Users will be able to track and log television content alongside films.",
-    "check": "The share of reviews requesting TV show support should decrease relative to the total number of feature requests."
+    "direction": "Prioritize investigating the feasibility of adding TV shows and series support, as well as movie ratings like PG or R, to address the most frequent specific feature requests.",
+    "outcome": "Users will be able to track television content and view age ratings within the app.",
+    "check": "The share of reviews requesting TV support and movie ratings should decrease relative to the total number of reviews."
    }
   },
   {

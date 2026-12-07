@@ -133,20 +133,33 @@
    },
    "actions": {
     "n": 21,
-    "specific": 5,
-    "noise": 16,
+    "specific": 7,
+    "noise": 14,
     "requests": [
      {
-      "request": "Fix review requests stopping and pending in queue",
+      "request": "Improve customer support response speed",
+      "count": 5,
+      "ids": [
+       "2195966",
+       "2195754",
+       "2129310",
+       "2096231",
+       "1981957"
+      ],
+      "quote": "… Judge me, loox, you name it, have instant customer support...avoid this app at all cost",
+      "stars": 1
+     },
+     {
+      "request": "Fix automated review request sending failures",
       "count": 1,
       "ids": [
        "2277427"
       ],
-      "quote": "… Each time, requests have built up in the pending queue and we have had to contact support. Support has then had to manually push the outstanding requests through, rather …",
+      "quote": "… Unfortunately, in the last few months our review requests have stopped sending on three separate occasions. Each time, requests have built up in the pending queue and we …",
       "stars": 3
      },
      {
-      "request": "Enable CSV export of reviews for users",
+      "request": "Enable CSV export of reviews",
       "count": 1,
       "ids": [
        "2129310"
@@ -155,28 +168,18 @@
       "stars": 1
      },
      {
-      "request": "Improve chat functionality and remove AI chatbot",
+      "request": "Fix review widgets loading slowly",
       "count": 1,
       "ids": [
-       "2096231"
+       "1981957"
       ],
-      "quote": "… Their chatbot only generates AI responses which isn't helpful!!!",
+      "quote": "… Over the past year, the review rating widgets have been loading extremely slowly, often requiring multiple page refreshes before they appear. This issue has intensified …",
       "stars": 1
-     },
-     {
-      "request": "Fix theme editor integration and app customization",
-      "count": 1,
-      "ids": [
-       "2010280"
-      ],
-      "quote": "… 1 Star for the app: I have a 2.0 theme and trying to set up was impossible; backend told me to edit in theme editor-> theme editor told me to edit in backend...round and …",
-      "stars": 5
      }
     ],
-    "single": true,
-    "direction": "Each review asks for something different, so there is no single change to make first. Treat them as individual reports: reproduce any bug, and reply to feature requests asking what they need it for.",
-    "outcome": "Each reporter gets an answer, and any bug that reproduces is fixed before it spreads.",
-    "check": "If two or more reviews start asking for the same thing, it becomes a direction here on the next run."
+    "direction": "Prioritize improving customer support response speed to address the highest volume of actionable feedback.",
+    "outcome": "Customers will receive timely assistance when contacting support.",
+    "check": "The share of reviews mentioning support response speed should decrease in future releases."
    }
   },
   {
@@ -242,9 +245,29 @@
    },
    "actions": {
     "n": 4,
-    "specific": 2,
-    "noise": 2,
+    "specific": 3,
+    "noise": 1,
     "requests": [
+     {
+      "request": "Improve customer support responsiveness and human access",
+      "count": 2,
+      "ids": [
+       "2342399",
+       "2195966"
+      ],
+      "quote": "Non existent customer service. You guys charge $23 for customers to even use your app, and you couldn't hire a few cs agent??",
+      "stars": 1
+     },
+     {
+      "request": "Stop charging users after app uninstallation",
+      "count": 2,
+      "ids": [
+       "2402392",
+       "2342399"
+      ],
+      "quote": "Charged after uninstalling the app -- I uninstalled Stamped on October 5, 2026, after migrating to Judge.me, but Stamped later charged my bank card directly. Only then …",
+      "stars": 1
+     },
      {
       "request": "Clarify billing cancellation process during uninstallation",
       "count": 1,
@@ -255,7 +278,7 @@
       "stars": 1
      },
      {
-      "request": "Fix review request delivery and display bugs",
+      "request": "Fix review request sending and display bugs",
       "count": 1,
       "ids": [
        "2342399"
@@ -264,10 +287,9 @@
       "stars": 1
      }
     ],
-    "single": true,
-    "direction": "Each review asks for something different, so there is no single change to make first. Treat them as individual reports: reproduce any bug, and reply to feature requests asking what they need it for.",
-    "outcome": "Each reporter gets an answer, and any bug that reproduces is fixed before it spreads.",
-    "check": "If two or more reviews start asking for the same thing, it becomes a direction here on the next run."
+    "direction": "First, implement a mechanism to stop billing automatically upon app uninstallation and clarify the cancellation process to address the recurring billing concerns. We should also investigate the review request sending and display bugs.",
+    "outcome": "Users will no longer experience unexpected charges after removing the app and will find the cancellation process transparent.",
+    "check": "The share of reviews mentioning billing and uninstallation should decrease in future releases."
    }
   },
   {
@@ -336,8 +358,9 @@
     "requests": [
      {
       "request": "Improve customer support responsiveness",
-      "count": 2,
+      "count": 3,
       "ids": [
+       "2342399",
        "2195754",
        "2129310"
       ],
@@ -352,11 +375,29 @@
       ],
       "quote": "… Review requests weren't sending for months—meaning we lost a lot of customer reviews—and we also noticed bugs with how reviews were displaying. When we reached out, we …",
       "stars": 1
+     },
+     {
+      "request": "Enable CSV review export functionality",
+      "count": 1,
+      "ids": [
+       "2129310"
+      ],
+      "quote": "This app is buggy, slow and I cannot get any help from customer support to export all my reviews to a .csv file. The only option is to have customer support do it but I …",
+      "stars": 1
+     },
+     {
+      "request": "Stop charging users after app uninstallation",
+      "count": 1,
+      "ids": [
+       "2342399"
+      ],
+      "quote": "Hi team,I’m writing to you because we recently had to uninstall your app, and I really wanted to share why. We used and loved your app for 4 years, so we’re truly sad to …",
+      "stars": 1
      }
     ],
-    "direction": "Prioritize fixing the review request sending and display bugs, then address the need for improved customer support responsiveness.",
-    "outcome": "Users will experience reliable automated review workflows and faster resolutions to their inquiries.",
-    "check": "The share of reviews mentioning bugs and support responsiveness should decrease in future releases."
+    "direction": "Prioritize improving customer support responsiveness and addressing the specific bugs in review request sending and display, as these are the most frequent actionable complaints. We should also investigate the billing issue regarding charges after uninstallation.",
+    "outcome": "Users will experience more reliable automated workflows and more timely assistance from the support team.",
+    "check": "The share of reviews mentioning support responsiveness, review request bugs, and post-uninstallation billing should decrease in subsequent releases."
    }
   },
   {
@@ -402,23 +443,23 @@
    },
    "actions": {
     "n": 2,
-    "specific": 1,
-    "noise": 1,
+    "specific": 2,
+    "noise": 0,
     "requests": [
      {
       "request": "Fix slow loading of review rating widgets",
-      "count": 1,
+      "count": 2,
       "ids": [
+       "2263169",
        "1981957"
       ],
       "quote": "… Over the past year, the review rating widgets have been loading extremely slowly, often requiring multiple page refreshes before they appear. This issue has intensified …",
       "stars": 1
      }
     ],
-    "single": true,
-    "direction": "Each review asks for something different, so there is no single change to make first. Treat them as individual reports: reproduce any bug, and reply to feature requests asking what they need it for.",
-    "outcome": "Each reporter gets an answer, and any bug that reproduces is fixed before it spreads.",
-    "check": "If two or more reviews start asking for the same thing, it becomes a direction here on the next run."
+    "direction": "Prioritize optimizing the loading speed of review rating widgets to address the performance issues reported in 2 reviews.",
+    "outcome": "Reviewers will no longer report delays or slowness when interacting with rating widgets.",
+    "check": "The share of reviews mentioning slow loading of rating widgets should decrease from 2 per release."
    }
   },
   {
@@ -477,12 +518,12 @@
     "noise": 1,
     "requests": [
      {
-      "request": "Fix review requests stuck in pending queue",
+      "request": "Fix automated review requests stopping and queuing",
       "count": 1,
       "ids": [
        "2277427"
       ],
-      "quote": "… Each time, requests have built up in the pending queue and we have had to contact support. Support has then had to manually push the outstanding requests through, rather …",
+      "quote": "… Unfortunately, in the last few months our review requests have stopped sending on three separate occasions. Each time, requests have built up in the pending queue and we …",
       "stars": 3
      },
      {

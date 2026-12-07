@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Review Radar · for Tiny</title>
-<meta name="description" content="Every public review of Tiny's eight apps, read by a local model and turned into the problems worth a look this week, with the evidence, the release it started in, and a reply ready to post.">
+<meta name="description" content="Public reviews of Tiny's eight apps, read by a local model and turned into the problems worth a look this week, with the evidence, the release it started in, and a reply ready to post.">
 <meta property="og:title" content="Review Radar · for Tiny">
-<meta property="og:description" content="What every public review of Tiny's apps is saying, ranked and ready to act on.">
+<meta property="og:description" content="What the public reviews of Tiny's apps are saying, ranked and ready to act on.">
 <meta property="og:image" content="https://aardappvark.github.io/review-radar/assets/og.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:url" content="https://aardappvark.github.io/review-radar/"><meta property="og:type" content="website">
@@ -249,7 +249,7 @@ footer p{max-width:560px;margin-top:10px}
   <div class="in">
     <div class="k">Review Radar · built for Tiny</div>
     <h1>What your reviews are <em>really saying.</em></h1>
-    <p class="lead">Every public review of Tiny's eight apps, read by a local model and turned into the handful of problems worth a look this week: the evidence, the release it started in, whether the fix worked, and a reply ready to post.</p>
+    <p class="lead">Public reviews of Tiny's eight apps, read by a local model and turned into the handful of problems worth a look this week: the evidence, the release it started in, whether the fix worked, and a reply ready to post.</p>
     <div class="ctas"><a class="btn pri" href="#apps">See the findings</a><a class="btn sec" href="#agents">Use it from Claude</a></div>
     <p class="built" id="built"></p>
     <div class="figs">
@@ -265,7 +265,7 @@ footer p{max-width:560px;margin-top:10px}
 <div class="in"><main id="app"></main></div>
 
 <section class="how" id="how"><div class="in grid">
-  <figure class="art" style="margin:0"><img src="assets/photo-margin.jpg" alt="" aria-hidden="true"><figcaption>Every review read, so the team doesn't have to.</figcaption></figure>
+  <figure class="art" style="margin:0"><img src="assets/photo-margin.jpg" alt="" aria-hidden="true"><figcaption>The reading done, so the team can get on with the fixing.</figcaption></figure>
   <div>
     <div class="k">How it works</div>
     <h2>Small enough to run every morning.</h2>
@@ -277,13 +277,13 @@ footer p{max-width:560px;margin-top:10px}
 <section class="origin" id="origin"><div class="in grid">
   <div>
     <div class="k">Where this came from</div>
-    <h2>A smaller cut of something I'd already built.</h2>
-    <p>Review Radar is a spin-off of <a href="https://undersigned.provenby.dev" target="_blank" rel="noopener">Undersigned</a>, a review ledger I built end to end in about five weeks as a publisher on the Solana dApp Store. I built it because I hit the problem Tiny's teams have: a star rating tells a developer nothing they can act on.</p>
-    <p>When Andrew's post landed, I pointed the same idea at Tiny's public reviews. The pieces that make this page work came straight from Undersigned, including the look of this page.</p>
+    <h2>The same problem, pointed at Tiny's apps.</h2>
+    <p>The idea comes from <a href="https://undersigned.provenby.dev" target="_blank" rel="noopener">Undersigned</a>, a review ledger I built end to end in about five weeks as a publisher on the Solana dApp Store. I built it because, as a publisher, I kept hitting one problem: a star rating tells a developer nothing they can act on.</p>
+    <p>When Andrew's post landed, I pointed that idea at Tiny's public reviews. The code here was written from scratch that day; what carried over is the thinking, the habits below and, later, the look of this page.</p>
     <div class="ctas"><a class="btn pri" href="https://youtu.be/tdjNWUJkEqI" target="_blank" rel="noopener">Watch the 3-minute demo</a><a class="btn sec" href="https://undersigned.provenby.dev" target="_blank" rel="noopener">Open Undersigned</a><a class="btn sec" href="https://github.com/aardappvark/undersigned-src" target="_blank" rel="noopener">Source</a></div>
   </div>
   <ul>
-    <li><b>Reviews turned into problems a team can fix</b>Undersigned watches 1,849 store apps every day; Review Radar runs the same reading over 8 Tiny apps.</li>
+    <li><b>Reviews turned into problems a team can fix</b>Undersigned watches 1,849 store apps every day for sudden rating bursts; Review Radar looks for the same spikes in 8 Tiny apps, then reads what people wrote.</li>
     <li><b>Local models, every number checked</b>The model drafts the words; the code computes every count, and a draft with a number it can't back is thrown out.</li>
     <li><b>Agents as first-class users</b>Undersigned ships a 26-tool MCP server; Review Radar has its own, with 8 tools.</li>
     <li><b>Every language</b>Undersigned’s app is in 28 languages; Review Radar translates Letterboxd’s reviews from 12 more countries, with the original a tap away.</li>
@@ -350,7 +350,7 @@ function actsBlock(x, L) {
   if (!x || !x.n) return '';
   const pc = Math.round(100 * x.specific / x.n);
   const reqs = (x.requests || []).map(r => `<li><span class="n">${r.count}</span><div class="rq">${esc(r.request)}${r.quote ? `<small>“${esc(r.quote)}”${r.stars ? ` · <span class="stars">${stars(r.stars)}</span>` : ''}</small>` : ''}</div></li>`).join('');
-  const head = `<div class="hd"><div class="h">Action points</div><div class="split">${x.specific} of ${x.n} reviews name something specific · ${x.noise} too vague to act on</div></div>
+  const head = `<div class="hd"><div class="h">Action points</div><div class="split">${x.specific} of ${x.n} reviews name something specific · ${x.noise} too vague to act on · one review can back several asks</div></div>
     <div class="meter" aria-hidden="true"><i style="width:${pc}%"></i></div>`;
   if (!x.requests || !x.requests.length)
     return `<div class="acts">${head}<p class="vague">None of these reviews names something specific to change (they say it's bad, not what or where), so there is no clear ask to act on yet. Worth a direct question to these users instead.</p></div>`;

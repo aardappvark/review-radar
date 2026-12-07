@@ -99,7 +99,7 @@
     "noise": 1,
     "requests": [
      {
-      "request": "Revert features previously included for free to free tier",
+      "request": "Revert features from premium to free",
       "count": 3,
       "ids": [
        "14686264722",
@@ -110,9 +110,9 @@
       "stars": 1
      }
     ],
-    "direction": "Revert the specific features that were previously included in the free tier back to the free tier to address the 3 reviews requesting this change.",
-    "outcome": "Users will no longer report frustration regarding the loss of previously free functionality.",
-    "check": "The share of reviews mentioning feature paywalls should decrease relative to the total number of reviews."
+    "direction": "Re-evaluate the current monetization strategy to move specific premium features back to the free tier, as requested by 3 reviews.",
+    "outcome": "Users will no longer encounter paywalls for the features that were previously moved to premium.",
+    "check": "The share of reviews complaining about the paywall should decrease relative to the total number of reviews released."
    }
   },
   {
@@ -170,7 +170,7 @@
     "noise": 0,
     "requests": [
      {
-      "request": "Revert paywalled features to free access",
+      "request": "Revert paywalled features to free tier",
       "count": 2,
       "ids": [
        "14686264722",
@@ -180,7 +180,7 @@
       "stars": 1
      }
     ],
-    "direction": "Start with the most-asked change: revert paywalled features to free access (2 of 2 reviews).",
+    "direction": "Start with the most-asked change: revert paywalled features to free tier (2 of 2 reviews).",
     "outcome": "Fewer reviews raising this problem after the release that ships it.",
     "check": "Watch this complaint's share of reviews in the next release on the \"Did the fix work?\" chart."
    }
@@ -240,19 +240,37 @@
     "noise": 0,
     "requests": [
      {
-      "request": "Send payment notifications and receipts for charges",
+      "request": "Send notifications for all charges and invoices",
       "count": 2,
       "ids": [
        "14214442056",
        "14186799545"
       ],
-      "quote": "… They have also failed to respond to the predatory pricing activities of refusing to send charge notifications (no receipts ever sent)",
+      "quote": "… They continue to charge me for three years and never sent me any confirmations of monthly payments invoice. They intentionally hid this information so I wouldn’t catch …",
+      "stars": 1
+     },
+     {
+      "request": "Simplify the subscription cancellation process",
+      "count": 1,
+      "ids": [
+       "14214442056"
+      ],
+      "quote": "",
+      "stars": null
+     },
+     {
+      "request": "Provide refunds for unused subscriptions",
+      "count": 1,
+      "ids": [
+       "14186799545"
+      ],
+      "quote": "… Their system is set up to take your money and their policy says they won’t provide a refund even though the app has not been used at all.",
       "stars": 1
      }
     ],
-    "direction": "Implement automated payment notifications and receipts for all charges to address the 2 reviews requesting better billing transparency.",
-    "outcome": "Users will no longer report missing documentation for their transactions.",
-    "check": "The share of reviews mentioning missing receipts or notifications should drop to zero."
+    "direction": "Implement automated notifications for all charges and invoices to address the two reviews requesting better billing visibility.",
+    "outcome": "Users will have clear, proactive records of all transactions and invoices.",
+    "check": "The share of reviews mentioning missing charge notifications should decrease relative to the total number of reviews."
    }
   },
   {

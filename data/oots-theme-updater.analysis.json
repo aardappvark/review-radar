@@ -103,17 +103,26 @@
    },
    "actions": {
     "n": 6,
-    "specific": 1,
-    "noise": 5,
+    "specific": 2,
+    "noise": 4,
     "requests": [
      {
-      "request": "Fix site freezing when adding items exceeding stock",
+      "request": "Fix inventory logic freezing site on stock limits",
       "count": 1,
       "ids": [
        "2065829"
       ],
-      "quote": "… When a customer tries to add more items than what's in stock, the entire site simply FREEZES instead of showing a proper message or limiting the quantity. This is a …",
+      "quote": "… The most game-breaking bug is the inventory logic. When a customer tries to add more items than what's in stock, the entire site simply FREEZES instead of showing a …",
       "stars": 1
+     },
+     {
+      "request": "Ensure AI transfers all custom coding",
+      "count": 1,
+      "ids": [
+       "2143154"
+      ],
+      "quote": "… I used the app which was good but it did not transfer all of my custom coding! However, I reached out to customer support and received great support from Euwi! Having a …",
+      "stars": 5
      }
     ],
     "single": true,

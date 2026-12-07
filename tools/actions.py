@@ -15,7 +15,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 APPS = {a["slug"]: a for a in json.loads((ROOT / "apps.json").read_text())}
 MODEL = "gemma4:26b"
-SKIP = re.compile(r"\b(israel|palestin|gaza|trump|biden|woke|nazi|fuck|shit|gaf|wtf|damn|bitch|idiot|retard|garbage|stupid|hate)\w*", re.I)
+SKIP = re.compile(r"\b(israel|palestin|gaza|trump|biden|woke|nazi|fuck|shit|gaf|wtf|damn|bitch|idiot|retard|garbage|stupid|hate|predator|scam|fraud|greed|thie[fv]|steal|rip.?off)\w*", re.I)
 
 
 def ask(system, user, num_predict=1400):
@@ -73,14 +73,15 @@ SORT_SYS = ("You triage app-store reviews for a product team. For each numbered 
             "could act on (a named feature, screen, setting, behaviour, device, design system such as Liquid Glass, language, price "
             "point, or a bug with circumstances); NOISE if it only gives a general feeling with nothing to act on (for example 'bad UI', "
             "'hate the new update', 'needs improvement', 'worse than before'). Group the SPECIFIC reviews into concrete requests: merge "
-            "reviews asking for the same thing; write each request as a short imperative phrase of at most 9 words, concrete and "
+            "reviews asking for the same thing; a review that raises several things belongs to every request it supports (for example a "
+            "review about a bug that also says it was charged after uninstalling goes under both); write each request as a short imperative phrase of at most 9 words, concrete and "
             "neutral (for example 'Adopt Apple's Liquid Glass design', 'Stop the app taking over phone audio'). Use only what the "
             "reviews say. Reply with JSON only: {\"requests\": [{\"request\": \"...\", \"ids\": [numbers]}], \"noise_ids\": [numbers]}.")
 DIR_SYS = ("You are a calm, practical product lead. From the requests below (with how many reviews ask for each), write: "
            "direction = one or two sentences saying exactly what the team should do first and why, naming the specific request(s); "
            "outcome = one sentence on what should change in reviews if it works; check = one sentence on how to tell, using the "
            "complaint's share of reviews release by release. The direction must move toward what the reviewers ask for, never the "
-           "opposite. Do not invent quantities or items that are not listed. Use only numbers given here (or none). No hype, no blame, "
+           "opposite. One review can support several requests, so never add counts together. Do not invent quantities or items that are not listed. Use only numbers given here (or none). No hype, no blame, "
            "no promises about dates. Reply with JSON only: {\"direction\": \"...\", \"outcome\": \"...\", \"check\": \"...\"}.")
 
 
@@ -95,7 +96,7 @@ def main(slug):
         rows = [reviews[i] for i in t.get("ids_recent", []) if i in reviews and (reviews[i]["body"] or reviews[i].get("title", "")).strip()]
         if len(rows) < 2:
             continue
-        listing = "\n".join(f"#{j} [{r['rating']}*] {(r.get('title') or '') + ': ' if r.get('title') else ''}{r['body'][:500]}" for j, r in enumerate(rows))
+        listing = "\n".join(f"#{j} [{r['rating']}*] {(r.get('title') or '') + ': ' if r.get('title') else ''}{r['body'][:3000]}" for j, r in enumerate(rows))
         try:
             out = ask(SORT_SYS, f"App: {a['name']}\nProblem: {t['label']}\n\nReviews:\n{listing}")
         except Exception as e:  # noqa: BLE001
@@ -104,7 +105,7 @@ def main(slug):
         valid = lambda ids: sorted({int(i) for i in ids if str(i).lstrip("-").isdigit() and 0 <= int(i) < len(rows)})
         seen, reqs = set(), []
         for q in out.get("requests", []):
-            ids = [i for i in valid(q.get("ids", [])) if i not in seen]
+            ids = valid(q.get("ids", []))   # a review can ask for several things, so it may back several requests
             name = str(q.get("request", "")).strip().rstrip(".")[:80]
             if not ids or not name:
                 continue
@@ -122,7 +123,8 @@ def main(slug):
                         "outcome": "Each reporter gets an answer, and any bug that reproduces is fixed before it spreads.",
                         "check": "If two or more reviews start asking for the same thing, it becomes a direction here on the next run."})
         elif reqs:
-            allowed = {str(x) for x in [len(rows), specific, noise] + [r["count"] for r in reqs]}
+            # Only a request's own count may be quoted: one review can back several requests, so a sum double-counts people.
+            allowed = {str(r["count"]) for r in reqs[:4]}
             prompt = (f"App: {a['name']}. Problem: {t['label']} ({len(rows)} reviews in the last {label}; {specific} specific, {noise} too vague to act on).\n"
                       + "\n".join(f"- {r['request']}: {r['count']} review{'s' if r['count'] != 1 else ''}" for r in reqs[:4]))
             for attempt in range(3):
